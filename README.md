@@ -11,8 +11,8 @@ I'm Rocko, a level 1 chud at programming; I mainly do game development, websites
 ![Static Badge](https://img.shields.io/badge/Javascript-green)
 
 ### Stats
-[![My Stats](https://github-stats-extended.vercel.app/api?username=RockoIsStinky)](https://github.com/stats-organization/github-stats-extended)
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=RockoIsStinky&rank_icon=percentile&hide_title=true&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=RockoIsStinky&rank_icon=percentile&hide_title=true&show_icons=true&include_all_commits=true&theme=dark_github)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=RockoIsStinky&layout=donut&hide_title=true&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=RockoIsStinky&layout=donut&hide_title=true&langs_count=4&theme=dark_github)
 
 
 
