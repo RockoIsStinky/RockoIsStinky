@@ -1,4 +1,8 @@
 # Bloink Bloink <img src="https://emoji.slack-edge.com/T09V59WQY1E/hyper/29457a6c31434c65.gif" width="40" alt="hyper" />
+<a href="https://gitfut.com/RockoIsStinky">
+  <img align="right" src="https://gitfut.com/RockoIsStinky.png" alt="My GitFut card" width="250" />
+</a>
+
 I'm Rocko, a level 1 chud at programming; I mainly do game development, websites, and occasionally electronics in my spare time. Come check out my janky websites!
 - [My Internet Portfolio](https://rockoisstinky.github.io/)  - My internet portfolio 
 - [SCRMBL](https://rockoisstinky.github.io/SCRMBL) - Scramble a rubix cube
@@ -9,11 +13,6 @@ I'm Rocko, a level 1 chud at programming; I mainly do game development, websites
 ![Static Badge](https://img.shields.io/badge/C-blue)
 ![Static Badge](https://img.shields.io/badge/Java-orange)
 ![Static Badge](https://img.shields.io/badge/Javascript-green)
-
-### Stats
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=RockoIsStinky&rank_icon=percentile&hide_title=true&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=RockoIsStinky&rank_icon=percentile&hide_title=true&show_icons=true&include_all_commits=true&theme=dark)\
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=RockoIsStinky&layout=compact&hide_title=true&langs_count=4&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=RockoIsStinky&layout=compact&hide_title=true&langs_count=4&theme=dark)
 
 
 
