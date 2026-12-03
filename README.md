@@ -1,6 +1,6 @@
 # Bloink Bloink <img src="https://emoji.slack-edge.com/T09V59WQY1E/hyper/29457a6c31434c65.gif" width="40" alt="hyper" />
 <a href="https://gitfut.com/RockoIsStinky">
-  <img align="right" src="https://gitfut.com/RockoIsStinky.png" alt="My GitFut card" width="250" />
+  <img align="right" src="https://gitfut.com/RockoIsStinky.png" alt="My GitFut card" width="240" />
 </a>
 
 I'm Rocko, a level 1 chud at programming; I mainly do game development, websites, and occasionally electronics in my spare time. Come check out my janky websites!
