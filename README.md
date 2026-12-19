@@ -4,7 +4,8 @@
 </a>
 
 I'm Rocko, a level 1 chud at programming; I mainly do game development, websites, and occasionally electronics in my spare time. Come check out my janky websites!
-- [My Internet Portfolio](https://rockoisstinky.github.io/)  - My internet portfolio 
+- [My Internet Portfolio](https://rockoisstinky.github.io/)  - My internet portfolio
+- [ASCII-DLE](https://github.com/RockoIsStinky/ASCII-DLE) - Want to larp linux and doodle ASCII on your terminal?
 - [SCRMBL](https://rockoisstinky.github.io/SCRMBL) - Scramble a rubix cube
 
 ### My Favorite Languages & Tools
