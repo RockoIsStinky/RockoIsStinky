@@ -20,8 +20,8 @@ I'm Rocko, a level 1 chud at programming; I mainly do game development, websites
 
 ### About Me
 - I have two dogs; one poops alot and occasionally bites me; the other one is just jolly
-- - My favorite holiday is Christmas - Eagles PCHFC
+- My favorite holiday is Christmas - Eagles PCHFC
 - I once peed in the local pool when I was 6.
-- - I ate grape-flavored toothpaste
+- I ate grape-flavored toothpaste
 - I shower
 
